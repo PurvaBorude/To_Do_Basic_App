@@ -1,0 +1,62 @@
+* {
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f4f6f8;
+}
+
+#root {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* Headings */
+h1 {
+  margin-bottom: 20px;
+}
+
+/* Inputs + selects */
+input,
+select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-right: 8px;
+}
+
+/* Buttons */
+button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  margin-right: 6px;
+}
+
+button:hover {
+  background: #1e4ed8;
+}
+
+button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+/* Task list items */
+div[style] {
+  background: white;
+  border-radius: 8px !important;
+  border: 1px solid #e5e7eb !important;
+  margin-bottom: 10px !important;
+}
+
+/* Checkbox alignment */
+input[type="checkbox"] {
+  transform: scale(1.2);
+}
